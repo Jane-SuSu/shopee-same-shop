@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "蝦皮同賣場湊單",
+  "version": "1.0.0",
+  "description": "輸入多項商品，找出同時有賣的蝦皮賣場。只讀取你自己打開的搜尋頁。",
+  "permissions": ["storage"],
+  "content_scripts": [
+    { "matches": ["https://shopee.tw/*"], "js": ["core.js", "panel.js"], "run_at": "document_idle" }
+  ]
+}
